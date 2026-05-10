@@ -1,0 +1,39 @@
+# generation settings
+image_width = 1280
+image_height = 720
+terrain_size = 1024
+noise_scale = 8.35
+detail_scale = 2.2
+detail_weight = 0.09
+octaves = 5
+persistence = 0.4
+lacunarity = 1.95
+height_amplitude = 72.0
+mountain_power = 1.55
+mountain_blend = 0.67
+height_contrast = 0.82
+water_level = 0.05
+snow_level = 0.99
+
+# seed
+seed = 6767
+
+# light settings
+light_dir_x = -0.4
+light_dir_y = -1.0
+light_dir_z = -0.25
+ambient = 0.28
+diffuse = 0.88
+specular = 0.02
+shadow_strength = 0.62
+
+# camera settings
+camera_start_x_ratio = 0.15
+camera_start_y_ratio = 1.30
+camera_start_z_ratio = 1.05
+camera_yaw = -72.0
+camera_pitch = -16.0
+camera_fov = 60.0
+camera_move_speed = 80.0
+camera_sprint_multiplier = 2.5
+camera_mouse_sensitivity = 0.10
